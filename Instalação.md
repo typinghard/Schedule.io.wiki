@@ -1,4 +1,3 @@
-# Instalação
 > Estamos trabalhando para disponibilizar o Schedule.io no nuget.org.
 
 ## Passo 1
