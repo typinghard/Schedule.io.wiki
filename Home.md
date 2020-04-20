@@ -9,4 +9,4 @@ Schedule.io tem suporte a .**Net Core 3.x** e aos banco de dados **MongoDb**, **
 
 
 ## Instalação
-Para instruções de instalação, acesse [Instalação](https://github.com/typinghard/Schedule.io).
+Para instruções de instalação, acesse [Instalação](https://github.com/typinghard/Schedule.io/wiki/Instalação).
