@@ -2,6 +2,20 @@
 ```c#
 PM > Install-Package Schedule.io -Version 1.0.0
 ``` 
+## Banco de Dados
+### SqlServer
+```c#
+PM > Install-Package Schedule.io.SqlServer -Version 1.0.0
+``` 
+
+### MongoDB
+```c#
+PM > Install-Package Schedule.io.MongoDB -Version 1.0.0
+``` 
+### RavenDB
+```c#
+PM > Install-Package Schedule.io.RavenDB -Version 1.0.0
+``` 
 
 ## Passo 1
 Depois da instalação, atualize seu arquivo de **Startup.cs** [OWIN](https://docs.microsoft.com/en-us/aspnet/aspnet/overview/owin-and-katana/owin-startup-class-detection) com o seguinte código:
