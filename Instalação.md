@@ -7,9 +7,9 @@ Depois da instalação, atualize seu arquivo de **Startup.cs** [OWIN](https://do
 public void ConfigureServices(IServiceCollection services)
 {
     services.AddScheduleIo(new ScheduleIoConfigurations(useEventSourcing: true));
-    services.AddScheduleIoRavenDb(new RavenDBConfig(new[] { Configuration["RavebDb:Url"] },
-                                                            Configuration["RavebDb:DataBase"],
-                                                            Configuration["RavebDb:Certificate:FileName"]));
+    services.AddScheduleIoRavenDb(new RavenDBConfig(new[] { Configuration["RavenDb:Url"] },
+                                                            Configuration["RavenDb:DataBase"],
+                                                            Configuration["RavenDb:Certificate:FileName"]));
 }
 
 public void Configure(IApplicationBuilder app)
